@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Payroll Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Employee Payroll Management System</h1>
+
+<div class="form-box">
+<h2>Add Employee</h2>
+<input type="text" id="name" placeholder="Name">
+<input type="number" id="id" placeholder="Employee ID">
+<input type="number" id="basic" placeholder="Basic Pay">
+<input type="number" id="allowance" placeholder="Allowance">
+<input type="number" id="deduction" placeholder="Deductions">
+<button onclick="addEmployee()">Add Employee</button>
+</div>
+
+<h2>Employee Records</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>ID</th>
+<th>Basic Pay</th>
+<th>Allowance</th>
+<th>Deductions</th>
+<th>Net Salary</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="employeeTable"></tbody>
+</table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
