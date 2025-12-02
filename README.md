@@ -51,7 +51,9 @@ No installation required — works entirely offline.
 - Add employees using the form  
 - View payroll records in the table  
 - Net salary auto-computed  
-- Delete button to remove any employee  
+- Delete button to remove any employee
+<img width="1419" height="1002" alt="Screenshot 2025-12-02 130147" src="https://github.com/user-attachments/assets/45b8950d-e4cb-4fb1-b249-78e6af36c4e8" />
+   
 
 ---
 
